@@ -9,7 +9,7 @@
 5. Most complex database code: <https://github.com/aryanchothe21/refundify-backend/blob/main/src/main/java/com/example/upi_tracker/repository/FailedTransactionRepository.java>
 
 ## Assignment 2
-[LLM chatbot architecture, vector databases, self-rating](assignment-2/Aryan_Chothe_Assignment2.pdf)
+[LLM chatbot architecture, vector databases, self-rating]([assignment-2/Aryan_Chothe_Assignment2.pdf](https://github.com/aryanchothe21/AccuKnox_task/tree/main/assignment-2))
 
 ## Assignment 3
 [Proud project](assignment-3/project.md)
