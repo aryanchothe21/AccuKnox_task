@@ -43,6 +43,4 @@ Each task folder also has its own README with details. In short:
 
 ---
 
-## Resume
 
-[Resume](https://github.com/aryanchothe21/AccuKnox_task/blob/main/Aryan_Chothe_Resume.pdf)
